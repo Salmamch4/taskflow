@@ -1,11 +1,14 @@
+<input [(ngModel)]="query" placeholder="Rechercher par titre" />
+<p>Recherche : {{ query() }}</p>
+
 <p>{{ count() }} tâche(s)</p>
 <button (click)="add()">Ajouter une tâche</button>
 <button (click)="clear()">Vider la liste</button>
 
-@if (tasks().length === 0) {
+@if (filteredTasks().length === 0) {
   <p class="empty">Aucune tâche pour l’instant</p>
 } @else {
-  @for (task of tasks(); track task.id) {
+  @for (task of filteredTasks(); track task.id) {
     <app-task-card [task]="task" (completed)="onCompleted($event)" />
   }
 }
