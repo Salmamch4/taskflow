@@ -4,3 +4,20 @@
   padding: 1rem;
   margin-bottom: 0.5rem;
 }
+.card {
+  background: white;
+  border: 1px solid #e0d7ee;
+  border-left: 5px solid #7b2cbf;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+h3 {
+  margin: 0 0 0.5rem;
+}
+
+p {
+  margin: 0.25rem 0;
+}
