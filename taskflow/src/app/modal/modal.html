@@ -1,0 +1,10 @@
+<div class="overlay">
+  <div class="modal">
+    <header>
+      <ng-content select="[modal-title]" />
+      <button (click)="close()">✕</button>
+    </header>
+
+    <ng-content />
+  </div>
+</div>
